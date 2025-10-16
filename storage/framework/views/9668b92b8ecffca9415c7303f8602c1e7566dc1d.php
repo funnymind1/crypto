@@ -1,0 +1,386 @@
+
+<!doctype html>
+<html class="no-js" lang="en-US"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="<?php echo e(asset('storage/app/public/' . $settings->favicon)); ?>" rel="icon" type="image/x-icon" />
+
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.1/css/all.css" integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr" crossorigin="anonymous">
+
+  
+<!-- Latest compiled and minified CSS -->
+<link rel="stylesheet" href="<?php echo e(asset('themes/custom/css/bootstrap.min.css')); ?>">
+<!-- jQuery library -->
+<script src="<?php echo e(asset('themes/custom/js/jquery.min.js')); ?>"></script>
+<!-- Popper JS -->
+<script src="<?php echo e(asset('themes/custom/js/popper.min.js')); ?>"></script>
+<!-- Latest compiled JavaScript -->
+<script src="<?php echo e(asset('themes/custom/js/bootstrap.min.js')); ?>"></script>
+<script src="<?php echo e(asset('themes/custom/js/jquery.form.js')); ?>"></script>
+
+<script src="<?php echo e(asset('themes/custom/js/moment.js')); ?>"></script>
+<script src="<?php echo e(asset('themes/custom/js/livestamp.min.js')); ?>"></script>
+
+<link href="<?php echo e(asset('themes/custom/css/animate.css')); ?>" rel="stylesheet" />
+<link href="<?php echo e(asset('themes/custom/css/main.css')); ?>" rel="stylesheet"/>
+<link href="<?php echo e(asset('themes/custom/css/home.css')); ?>" rel="stylesheet"/>
+
+<link rel="stylesheet" type="text/css" href="<?php echo e(asset('themes/custom/slick/slick.css')); ?>">
+<link rel="stylesheet" type="text/css" href="<?php echo e(asset('themes/custom/slick/slick-theme.css')); ?>">
+
+<title><?php echo e($settings->site_name); ?></title>
+<link rel="manifest" href="<?php echo e(asset('themes/custom/js/manifest.json')); ?>">
+<meta name="theme-color" content="#FCB42D">
+<meta name="msapplication-navbutton-color" content="#FCB42D">
+<!-- iOS Safari -->
+<meta name="apple-mobile-web-app-status-bar-style" content="#FCB42D">
+
+
+<meta name="theme-color" content="#FCB42D">
+<meta name="msapplication-navbutton-color" content="#FCB42D">
+<!-- iOS Safari -->
+<meta name="apple-mobile-web-app-status-bar-style" content="#FCB42D">
+
+<link href="<?php echo e(asset('storage/app/public/' . $settings->favicon)); ?>" rel="icon" type="image/x-icon" />
+<link rel="icon" sizes="192x192" href="<?php echo e(asset('storage/app/public/' . $settings->favicon)); ?>">
+
+<meta name="keywords" content="<?php echo e($settings->site_name); ?>" />
+<meta property="og:image" content="<?php echo e(asset('storage/app/public/' . $settings->favicon)); ?>" />
+
+<meta name="msapplication-square310x310logo" content="<?php echo e(asset('storage/app/public/' . $settings->favicon)); ?>">
+<meta name="msapplication-square70x70logo" content="<?php echo e(asset('storage/app/public/' . $settings->favicon)); ?>">
+<meta name="msapplication-square150x150logo" content="<?php echo e(asset('storage/app/public/' . $settings->favicon)); ?>">
+<meta name="msapplication-wide310x150logo" content="<?php echo e(asset('storage/app/public/' . $settings->favicon)); ?>">
+
+<link rel="apple-touch-icon-precomposed" href="<?php echo e(asset('storage/app/public/' . $settings->favicon)); ?>">
+<link rel="apple-touch-icon-precomposed" sizes="57x57" href="<?php echo e(asset('storage/app/public/' . $settings->favicon)); ?>" />
+<link rel="apple-touch-icon-precomposed" sizes="72x72" href="<?php echo e(asset('storage/app/public/' . $settings->favicon)); ?>" />
+<link rel="apple-touch-icon-precomposed" sizes="114x114" href="<?php echo e(asset('storage/app/public/' . $settings->favicon)); ?>" />
+<link rel="apple-touch-icon-precomposed" sizes="144x144" href="<?php echo e(asset('storage/app/public/' . $settings->favicon)); ?>" />
+
+
+<meta property="og:site_name" content="<?php echo e($settings->site_name); ?>">
+<meta property="og:title" content="Trading With <?php echo e($settings->site_name); ?>" />
+<meta name="description" content="<?php echo e($settings->site_name); ?> LIMITED???
+INVEST IN A LEADING
+TRADE AND INVESTMENT
+COMPANY, OPERATING IN
+THE UK. 
+SERVICES INCLUDE: FOREX TRADING
+CRYPTOCURRENCIES, STOCKS & COMMODITIES INVESTMENTS. OIL & GAS, REAL ESTATE INVESTMENTS, MARKET
+RESEARCH AND ANALYSIS:
+ASSISTING BOTH INDIVIDUALS & COMPANIES INVEST IN THE 
+COMMERCIAL MARKET.TRAINING CLIENTS & INVESTORS TO BECOME
+EXPERTISE.???">
+<meta property="og:description" content="<?php echo e($settings->site_name); ?> LIMITED???
+INVEST IN A LEADING
+TRADE AND INVESTMENT
+COMPANY, OPERATING IN
+THE UK. 
+SERVICES INCLUDE: FOREX TRADING
+CRYPTOCURRENCIES, STOCKS & COMMODITIES INVESTMENTS. OIL & GAS, REAL ESTATE INVESTMENTS, MARKET
+RESEARCH AND ANALYSIS:
+ASSISTING BOTH INDIVIDUALS & COMPANIES INVEST IN THE 
+COMMERCIAL MARKET.TRAINING CLIENTS & INVESTORS TO BECOME
+EXPERTISE.???">
+<meta property="og:type" content="website" />
+
+
+</head>
+<body>
+
+
+<script>
+  function functionConfirm(msg, myYes, myNo) {
+    var confirmBox = $("#confirm");
+    confirmBox.find(".message").text(msg);
+    confirmBox.find(".yes,.no").unbind().click(function() {
+      confirmBox.fadeOut();
+    });
+    confirmBox.find(".yes").click(myYes);
+    confirmBox.find(".no").click(myNo);
+    confirmBox.fadeIn();
+  }
+</script>
+<div id="confirm">
+  <div class="shadow rounded container border">
+      <div class="message p-3"></div>
+      <div class="text-right border-top p-3 bg-light">
+        <button aria-label="Yes" class="btn btn-primary yes">Yes</button>
+        <button aria-label="No" class="btn btn-danger no">No</button>
+      </div>
+  </div>
+</div> <nav class="navbar navbar-expand-lg bg-primary navbar-dark text-light py-1" style="position: relative; z-index: 20000">
+    <!-- Toggler/collapsibe Button -->
+    <button class="navbar-toggler" type="button" type="button" id="menu_btn">
+      <img src="<?php echo e(asset('themes/custom/images/signs.svg')); ?>" style="width: 30px" >
+    </button>
+    <!-- Brand -->
+    
+    <a class="navbar-brand mr-auto" href="<?php echo e(route('dashboard')); ?>">
+      <img src="<?php echo e(asset('storage/app/public/'.$settings->logo)); ?>" title="<?php echo e($settings->site_name); ?>" style="height: 40px"/>
+    </a>
+  
+	<ul class="navbar-nav ml-auto" style="-ms-flex-direction: row; flex-direction: row;">
+		<li class="nav-item dropdown">
+			<a class="nav-link pl-2 pr-0" href="#" id="navbardrop" data-toggle="dropdown">
+				<span class="d-none d-md-inline">Hello, <?php echo e(auth()->user()->name); ?></span>
+				<img src="<?php echo e(asset('themes/custom/images/avatar.png')); ?>" style="width: 30px; height:30px" class="rounded-circle ml-2"/>
+			</a>
+			<div class="dropdown-menu dropdown-menu-right" style="position: absolute;">
+				<a class="dropdown-item" href="<?php echo e(route('profile')); ?>"><?php echo e(auth()->user()->name); ?></a>
+				
+				<a class="dropdown-item" href="<?php echo e(route('profile')); ?>">Change Password</a>
+				
+				<div class="dropdown-divider"></div> 
+				<a class="dropdown-item" href="<?php echo e(route('logout')); ?>" onclick="event.preventDefault();
+				document.getElementById('logout-form').submit();"  ><i class="fa fa-power-off"></i> Sign Out</a>
+				 <form id="logout-form" action="<?php echo e(route('logout')); ?>" method="POST"
+				 style="display: none;">
+				 <?php echo e(csrf_field()); ?>
+
+			 </form>
+			</div>
+		</li>
+	</ul>
+  </nav>
+  
+<script src="https://widgets.coingecko.com/coingecko-coin-price-marquee-widget.js"></script>
+<coingecko-coin-price-marquee-widget  coin-ids="bitcoin,ethereum,eos,ripple,litecoin" currency="usd" background-color="#FFF" locale="en" font-color="#333"></coingecko-coin-price-marquee-widget>
+ 
+<div class="udex-container">
+<div class="udex-sidebar udex-collapse" id="mySidebar">
+	<ul class="nav flex-column">
+		<li class="nav-item "><a href="<?php echo e(route('dashboard')); ?>" class="nav-link"><i class="fas fa-compass"></i> Dashboard</a></li>
+	</ul>
+	<div class="px-4 py-2 font-weight-bold">Fund</div>
+	<ul class="nav flex-column">
+	
+		<li class="nav-item "><a class="nav-link" href="<?php echo e(route('deposits')); ?>"> <i class="fa fa-inbox"></i> Deposit Funds</a></li>
+		
+		<li class="nav-item "><a class="nav-link" href="<?php echo e(route('withdrawalsdeposits')); ?>"> <i class="far fa-money-bill-alt"></i> Withdraw Funds</a></li>
+			<li class="nav-item "><a class="nav-link" href="<?php echo e(route('accounthistory')); ?>"> <i class="fa fa-history"></i> User Fund Log</a></li>
+	
+	</ul>
+	<div class="px-4 py-2 font-weight-bold">Others</div>
+	<ul class="nav flex-column">
+	    	<li class="nav-item "><a class="nav-link" href="<?php echo e(route('signal')); ?>"> <i class="fa fa-signal"></i> Purchase Signal</a></li>
+		<?php if(Auth::user()->signals!=Null): ?>
+		<li class="nav-item "><a class="nav-link" href="<?php echo e(route('mysingals', 'All')); ?>"> <i class="fa fa-list"></i> My Signals</a></li>
+		<?php endif; ?>
+		<li class="nav-item "><a class="nav-link" href="<?php echo e(route('mplans')); ?>"> <i class="fa fa-suitcase"></i> Upgrade Account</a></li>
+		<li class="nav-item "><a class="nav-link" href="<?php echo e(route('myplans', 'All')); ?>"> <i class="fa fa-briefcase"></i> My Plans</a></li>
+		<li class="nav-item "><a class="nav-link" href="<?php echo e(route('referuser')); ?>"> <i class="fa fa-crosshairs"></i> Affiliate Program</a></li>
+		<?php if( Auth::user()->account_verify==Null): ?>
+		<li class="nav-item "><a class="nav-link" href="<?php echo e(route('account.verify')); ?>"> <i class="fa fa-id-card"></i> Verify Account</a></li>
+	<?php endif; ?>
+		<li class="nav-item "><a class="nav-link d-flex" href="<?php echo e(route('tradinghistory')); ?>"> <i class="far fa-money-bill-alt"></i> Profit  History
+			
+		</a></li>
+		<li class="nav-item "><a class="nav-link" href="<?php echo e(route('support')); ?>"> <i class="fa fa-bullhorn"></i> Support</a></li>
+		<li class="nav-item"><a class="nav-link" href="<?php echo e(route('logout')); ?>" onclick="event.preventDefault();
+			document.getElementById('logout-form').submit();"> <i class="fa fa-power-off"></i> Logout</a>
+		<form id="logout-form" action="<?php echo e(route('logout')); ?>" method="POST"
+		style="display: none;">
+		<?php echo e(csrf_field()); ?>
+
+	</form>
+		
+		</li>
+	</ul>
+</div>
+
+<?php echo $__env->yieldContent('content'); ?>
+
+<div class="dash_footer mt-4 small">
+	<p>
+		Copyright © <?php echo e($settings->site_name); ?> Investment Company offers a simple and transparent mechanism for attracting investments and making profits.
+		<br />
+	</p>
+	</div>	
+</div>
+
+<script>
+	$('.place_order').click(function(){
+		$('#'+$(this).attr('for')).prop("checked", true);
+		var amt = <?php echo e(number_format(Auth::user()->account_bal, 2, '.', ',')); ?>;
+		var exp = $('#expire');
+		var msg = $('#notifiAlert');
+		if(amt.val() == ''){
+			msg.html('<div class="alert alert-danger">Invalid amount</div>');
+		} else if (amt.val() < 50) {
+			msg.html('<div class="alert alert-danger">Please select an amount that is no less than 50 USD</div>');
+		} else if (amt.val() >= 510000000) {
+			msg.html('<div class="alert alert-danger">Please fund your account to continue</div>');
+		} else if (exp.val() == '') {
+			msg.html('<div class="alert alert-danger">Invalid expiring date</div>');
+		} 
+	});
+$("#select_assets").change(function(){
+	var asset = $(this).val();
+	window.location.href = "<?php echo e($settings->site_address); ?>?asset="+asset;
+	$('body').prepend('<div class="loading-container"><div class="loading-item"><img src="<?php echo e(asset('themes/custom/images/loader-100px.gif')); ?>"></div></div>');
+});
+</script>
+<div class="modal" id="profileModal">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <!-- Modal Header -->
+      
+
+      <!-- Modal body -->
+      
+
+    </div>
+  </div>
+</div>
+</div>
+
+<script>
+$(document).on('change', '#image_upload_file', function () {
+var progressBar = $('.progressBar'), bar = $('.progressBar .bar'), percent = $('.progressBar .percent');
+$("#profileModal").modal("hide");
+$('#image_upload_form').ajaxForm({
+    beforeSend: function() {
+		progressBar.fadeIn();
+        var percentVal = '0%';
+        bar.width(percentVal)
+        percent.html(percentVal);
+    },
+    uploadProgress: function(event, position, total, percentComplete) {
+        var percentVal = percentComplete + '%';
+        bar.width(percentVal)
+        percent.html(percentVal);
+    },
+    success: function(html, statusText, xhr, $form) {		
+		obj = $.parseJSON(html);	
+		if(obj.status){		
+			var percentVal = '100%';
+			bar.width(percentVal)
+			percent.html(percentVal);
+			$("#imgArea>img").prop('src','<?php echo e($settings->site_address); ?>/'+obj.image_small);		
+		} else {
+			alert(obj.error);
+		}
+    },
+	complete: function(xhr) {
+		progressBar.fadeOut();
+	}	
+}).submit();
+
+});
+</script>
+<div class="udex-overlay" id="myOverlay"></div>
+
+<!-- The Modal -->
+<div class="modal fade" id="noticeModal" role="dialog">
+  <div class="modal-dialog modal-dialog-scrollable modal-dialog-centered">
+    <div class="modal-content">
+
+      <!-- Modal Header -->
+      <div class="modal-header">
+        <h4 class="modal-title">Notice!</h4>
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+
+      <!-- Modal body -->
+      <div class="modal-body">
+        Do not pay to any wallet address aside from the company's Official wallet
+      </div>
+
+      <!-- Modal footer -->
+      <div class="modal-footer">
+        <button type="button" class="btn btn-danger" data-dismiss="modal">Close</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+<script>
+	function copyFunction(text){
+		var dummy = document.createElement("textarea");
+		document.body.appendChild(dummy);
+		dummy.value = text;
+		dummy.select();
+		document.execCommand("copy");
+		document.body.removeChild(dummy);
+		alert('Copied');
+	}
+</script>
+<script>
+if ($(window).width() > 992) {
+	boxPosition = $(".udex-sidebar").offset().top;
+	$(window).scroll(function(){
+	   var isFixed = $(".udex-sidebar").css("position") === "fixed";
+	   if($(window).scrollTop() > boxPosition && !isFixed){
+				$(".udex-sidebar").css({position:"fixed", top: "0px"});
+	   }else if($(window).scrollTop() < boxPosition){
+			$(".udex-sidebar").css({position:"absolute", top: "auto"});
+	   }
+	});
+}
+</script>
+<script>
+// Add the following code if you want the name of the file appear on select
+$(".custom-file-input").on("change", function() {
+  var fileName = $(this).val().split("\\").pop();
+  $(this).siblings(".custom-file-label").addClass("selected").html(fileName);
+});
+</script>
+
+<script>
+$("#menu_btn").click( function(){
+	$("#mySidebar").toggle();
+	$("#main, .udex_footer").toggleClass("cubic-left");
+	$("body").toggleClass("udex_overflow");
+});
+$("#account_menu").click( function(){
+	$("#myAccount").toggle();
+	$("#main, .udex_footer").toggleClass("cubic-right");
+	$("body").toggleClass("udex_overflow");
+});
+</script>
+
+<style>
+  .skiptranslate {
+    display: none !important;
+  }
+  body {
+    top: 0 !important;
+  }
+</style>
+<div id="google_translate_element" style="display:none"></div>
+<script type="text/javascript">
+function googleTranslateElementInit() {
+  new google.translate.TranslateElement({pageLanguage: "en"}, 'google_translate_element');
+}
+</script>
+
+<script src='https://quidinvestmentgroup.com/user/assets/libs/jquery/jquery.min.js'></script>
+
+<script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+<?php if($settings->whatsapp): ?>
+    <script type="text/javascript">
+        (function () {
+            var options = {
+                whatsapp: "<?php echo e($settings->whatsapp); ?>", // WhatsApp number
+                call_to_action: "Message us", // Call to action
+                position: "left", // Position may be 'right' or 'left'
+                pre_filled_message: "Hello I am", // WhatsApp pre-filled message
+            };
+            var proto = document.location.protocol, host = "getbutton.io", url = proto + "//static." + host;
+            var s = document.createElement('script'); s.type = 'text/javascript'; s.async = true; s.src = url + '/widget-send-button/js/init.js';
+            s.onload = function () { WhWidgetSendButton.init(host, proto, options); };
+            var x = document.getElementsByTagName('script')[0]; x.parentNode.insertBefore(s, x);
+        })();
+    </script>
+    <?php endif; ?>
+    <?php if($settings->tido): ?>
+    <script src="//code.tidio.co/<?php echo e($settings->tido); ?>" async></script>
+    <?php endif; ?>
+</body>
+</html><?php /**PATH C:\xampp\htdocs\trade\resources\views/layouts/dasht.blade.php ENDPATH**/ ?>
